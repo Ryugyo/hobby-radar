@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270" fill="#e7eef5">
+  <defs>
+    <linearGradient id="armor" x2=".45" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#d0deeb"/><stop offset="1" stop-color="#8194b1"/></linearGradient>
+    <linearGradient id="iron" x2=".6" y2="1"><stop stop-color="#58728b"/><stop offset=".55" stop-color="#2f475e"/><stop offset="1" stop-color="#101e33"/></linearGradient>
+    <linearGradient id="signal" x2=".5" y2="1"><stop stop-color="#ffb14b"/><stop offset="1" stop-color="#eb401d"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 28V0H28" fill="none" stroke="#accbe6" opacity=".15"/></pattern>
+    <g id="side" stroke="#142335" stroke-linejoin="round" stroke-width="2">
+      <path d="M74 158L81 55 94 47 118 72 148 151" fill="url(#iron)"/>
+      <path d="M77 127L86 54 98 66 108 133" fill="url(#armor)"/>
+      <path d="M85 112L89 68 93 104 103 119" fill="url(#signal)" stroke="none"/>
+      <path d="M116 177L155 125 199 144 196 193 146 209Z" fill="url(#iron)"/>
+      <path d="M12 229L39 170 101 145 152 191 91 282H31Z" fill="#142335"/>
+      <path d="M10 204L39 146 109 127 136 147 105 197 37 217Z" fill="url(#armor)"/>
+      <path d="M13 203L44 152 110 134 107 141 55 161 32 201" stroke="none" fill="#fff"/>
+      <path d="M70 207L97 160 121 145 130 150 102 198Z" fill="#405771"/>
+      <path d="M19 195L29 174 49 167 35 192Z" fill="#f35d23" stroke="none"/>
+      <path d="M35 219L97 203 85 221 49 234Z" fill="#48617b"/>
+      <path d="M48 245L90 229 77 266 33 284Z" fill="url(#armor)"/>
+      <path d="M102 219L125 162 165 143 208 177 212 265 173 288Z" fill="url(#iron)"/>
+      <path d="M85 212L120 153 169 170 205 206 193 244 130 230Z" fill="url(#armor)"/>
+      <path d="M89 210L125 160 170 177 112 179 120 206Z" fill="white" stroke="none"/>
+      <path d="M119 181L163 186 182 208 124 201Z" fill="#1b3042"/>
+      <path d="M130 187L162 191 170 201 131 196Z" fill="url(#signal)" stroke="none"/>
+      <path d="M124 229L164 237 191 275H154Z" fill="#607991"/>
+      <path d="M136 248L166 257M151 266L180 273" fill="none" stroke="#101e33" stroke-width="7"/>
+    </g>
+  </defs>
+  <path d="M0 0H420V270H0Z" fill="url(#grid)"/>
+  <g fill="none" stroke="#829ebc" opacity=".47"><circle cx="210" cy="140" r="122"/><circle cx="210" cy="140" r="105" stroke-dasharray="2 7"/><path d="M210 6v30M385 30h16v16M30 88v12M24 94h12"/></g>
+  <path d="M150 135H270V270H150Z" fill="#111d31"/>
+  <use href="#side"/><use href="#side" transform="translate(420 0) scale(-1 1)"/>
+  <g stroke="#122139" stroke-linejoin="round" stroke-width="3">
+    <path fill="#1a2c41" d="M152 75L183 53H237L268 75 279 135 231 164H189L141 135Z"/>
+    <path fill="url(#armor)" d="M144 133L152 79 174 54 202 43H225L253 63 269 86 278 133 253 123 241 91H179L166 123Z"/>
+    <path stroke="none" fill="white" d="M152 104L157 80 179 57 207 48 188 68 182 87Z"/>
+    <path fill="url(#iron)" d="M168 98L192 76H228L252 98 241 123 210 143 179 123Z"/>
+    <path fill="#0a1523" d="M163 91L210 85 257 91 246 113 210 124 174 113Z"/>
+    <path stroke="none" fill="#51ddff" d="M174 97L210 100 246 97 237 106 210 111 183 106Z"/>
+    <path stroke="none" fill="#edffff" d="M184 100L210 103 238 100 210 107Z"/>
+    <path fill="url(#armor)" d="M178 129L183 116 210 126 237 116 242 129 220 158H200Z"/>
+    <path fill="url(#iron)" d="M199 135H221L216 158H204Z"/>
+    <path fill="url(#signal)" d="M200 52L210 38 220 52 217 76H203Z"/>
+    <path fill="url(#iron)" d="M185 207L210 193 235 207 231 242 210 257 189 242Z"/>
+    <path fill="url(#signal)" d="M196 213L210 205 224 213 221 236 210 243 199 236Z"/>
+  </g>
+  <g fill="#fc7844"><path d="M351 24h7l-7 10h-7ZM362 24h7l-7 10h-7ZM373 24h7l-7 10h-7Z"/></g>
+</svg>
